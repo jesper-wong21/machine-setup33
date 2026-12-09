@@ -1,0 +1,6 @@
+[user]
+	name = Jesper Wong
+	email = garciawuy775@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
